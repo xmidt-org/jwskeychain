@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/jwskeychain instead.
 module github.com/xmidt-org/jwskeychain
 
 go 1.26
